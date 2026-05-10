@@ -1,0 +1,9 @@
+# PlatformIO build artifacts
+.pio/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
